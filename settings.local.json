@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(./Watchers/gmail_watcher.sh)",
+      "Bash(ls:*)",
+      "Bash(for f:*)",
+      "Bash(do ./MCP/gmail_sender.sh \"$f\")",
+      "Bash(done)",
+      "Bash(./MCP/linkedin_poster.sh \"MCP/Approved/whatsapp_linkedin_weekly_update_v2.md\")",
+      "Bash(./MCP/linkedin_poster.sh \"MCP/Approved/whatsapp_linkedin_update.md\")"
+    ]
+  }
+}
